@@ -1,0 +1,21 @@
+knob,lam_fft,lam_peaks,n_peaks
+trim 1.5/3 mm,3.033,2.139,16
+trim 2/3 mm,3.025,2.139,16
+trim 3/3 mm,3.012,2.139,16
+trim 4/4 mm,3.011,2.139,16
+trim 5/5 mm,3.006,1.936,15
+trim 3/6 mm,3.024,2.139,16
+Gaussian high pass 1.5 mm,3.012,1.965,19
+Gaussian high pass 2 mm,3.023,2.254,17
+Gaussian high pass 2.5 mm,3.012,2.139,16
+Gaussian high pass 3 mm,3.023,2.543,15
+Gaussian high pass 4 mm,3.023,2.312,12
+de-graining sigma 0 mm,3.001,1.734,21
+de-graining sigma 0.15 mm,3.001,1.936,19
+de-graining sigma 0.25 mm,3.012,2.139,16
+de-graining sigma 0.4 mm,3.034,2.977,13
+de-graining sigma 0.6 mm,8.565,5.723,9
+"polynomial detrend, order 2",3.012,3.006,11
+"polynomial detrend, order 3",3.023,2.225,11
+"polynomial detrend, order 5",3.023,2.312,12
+running-mean high pass 8 mm,8.565,2.717,16

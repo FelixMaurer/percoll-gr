@@ -1,0 +1,6 @@
+hct,ips,n_c,W_tw_aJ,E_int_aJ,predicted_band,basis
+15,60,6.265,6.273,39.3,1,analytic E_int vs simulated onset window; no CUDA run
+15,80,6.695,9.063,60.7,1,analytic E_int vs simulated onset window; no CUDA run
+20,35,4.261,2.785,11.9,0,analytic E_int vs simulated onset window; no CUDA run
+20,80,4.227,9.063,38.3,1,analytic E_int vs simulated onset window; no CUDA run
+25,35,4.266,2.785,11.9,0,analytic E_int vs simulated onset window; no CUDA run

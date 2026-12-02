@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "percoll-gr: analysis and figure code for the Percoll-induced interaction potential of red blood cells"
+type: software
+license: MIT
+repository-code: "https://github.com/FelixMaurer/percoll-gr"
+authors:
+  - family-names: Maurer
+    given-names: Felix
+  - family-names: Korneev
+    given-names: Kirill
+  - family-names: Haessig
+    given-names: Christoph
+  - family-names: Kaestner
+    given-names: Lars
+  - family-names: Wagner
+    given-names: Christian
+  - family-names: Koos
+    given-names: Erin
+  - family-names: Lettinga
+    given-names: Minne Paul
+  - family-names: Darras
+    given-names: Alexis
+preferred-citation:
+  type: article
+  title: "Characterizing the Percoll-induced interaction potential of red blood cells from micro- to macro-scale"
+  journal: "Proceedings of the National Academy of Sciences"
+  authors:
+    - family-names: Maurer
+      given-names: Felix
+    - family-names: Korneev
+      given-names: Kirill
+    - family-names: Haessig
+      given-names: Christoph
+    - family-names: Kaestner
+      given-names: Lars
+    - family-names: Wagner
+      given-names: Christian
+    - family-names: Koos
+      given-names: Erin
+    - family-names: Lettinga
+      given-names: Minne Paul
+    - family-names: Darras
+      given-names: Alexis

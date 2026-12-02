@@ -1,0 +1,116 @@
+{
+ "Lambda_star": 2.399,
+ "ell_um": 270.0,
+ "tubes": {
+  "IPS63_3": {
+   "cen_meas": 2.49,
+   "cen_model": 2.503,
+   "cen_model_min": 2.392,
+   "cen_model_max": 2.579,
+   "frame_sd": 0.119,
+   "cen_published": null,
+   "W1_model": 0.228,
+   "W1_published": null,
+   "M_model_median": 0.146
+  },
+  "IPS90_3": {
+   "cen_meas": 2.244,
+   "cen_model": 2.453,
+   "cen_model_min": 2.401,
+   "cen_model_max": 2.502,
+   "frame_sd": 0.108,
+   "cen_published": null,
+   "W1_model": 0.151,
+   "W1_published": null,
+   "M_model_median": 0.98
+  },
+  "IPS76_2": {
+   "cen_meas": 2.353,
+   "cen_model": 2.451,
+   "cen_model_min": 2.332,
+   "cen_model_max": 2.519,
+   "frame_sd": null,
+   "cen_published": 3.542,
+   "W1_model": 0.159,
+   "W1_published": 0.393,
+   "M_model_median": 0.648
+  },
+  "IPS76_3": {
+   "cen_meas": 2.257,
+   "cen_model": 2.451,
+   "cen_model_min": 2.332,
+   "cen_model_max": 2.519,
+   "frame_sd": null,
+   "cen_published": 3.323,
+   "W1_model": 0.178,
+   "W1_published": 0.357,
+   "M_model_median": 0.648
+  },
+  "IPS76_4": {
+   "cen_meas": 2.732,
+   "cen_model": 2.451,
+   "cen_model_min": 2.332,
+   "cen_model_max": 2.519,
+   "frame_sd": null,
+   "cen_published": 3.511,
+   "W1_model": 0.203,
+   "W1_published": 0.258,
+   "M_model_median": 0.648
+  }
+ },
+ "mean_abs_diff_five": 0.159,
+ "mean_abs_diff_hct": 0.191,
+ "mean_abs_diff_published_hct": 1.012,
+ "published_minus_measured": [
+  1.189,
+  1.066,
+  0.779
+ ],
+ "measured_sd_five": 0.202,
+ "measured_mean_five": 2.415,
+ "same_profile_hct": true,
+ "ell_scan_ips90": {
+  "230": {
+   "cen": 2.065,
+   "W1": 0.209
+  },
+  "250": {
+   "cen": 2.214,
+   "W1": 0.157
+  },
+  "270": {
+   "cen": 2.407,
+   "W1": 0.17
+  },
+  "290": {
+   "cen": 2.558,
+   "W1": 0.172
+  }
+ },
+ "ell_scan_hct4": {
+  "230": {
+   "cen": 2.001,
+   "W1": 0.377
+  },
+  "250": {
+   "cen": 2.195,
+   "W1": 0.274
+  },
+  "270": {
+   "cen": 2.402,
+   "W1": 0.177
+  },
+  "290": {
+   "cen": 2.56,
+   "W1": 0.132
+  },
+  "310": {
+   "cen": 2.701,
+   "W1": 0.157
+  },
+  "330": {
+   "cen": 2.834,
+   "W1": 0.156
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "rows": [
+  {
+   "ell_um": 191.0,
+   "n_band": 10,
+   "n_cond": 15,
+   "strongest_nonbanding_aJ": 11.9,
+   "weakest_banding_aJ": 14.0,
+   "E_threshold_analytic_aJ": 11.0,
+   "Lambda_sim_mm": 1.5,
+   "Lambda_star_mm": 1.7,
+   "max_modulation_pct": 54.8
+  },
+  {
+   "ell_um": 270.6,
+   "n_band": 7,
+   "n_cond": 15,
+   "strongest_nonbanding_aJ": 16.1,
+   "weakest_banding_aJ": 28.2,
+   "E_threshold_analytic_aJ": 22.1,
+   "Lambda_sim_mm": 2.05,
+   "Lambda_star_mm": 2.4,
+   "max_modulation_pct": 74.6
+  },
+  {
+   "ell_um": 339.0,
+   "n_band": 7,
+   "n_cond": 15,
+   "strongest_nonbanding_aJ": 16.1,
+   "weakest_banding_aJ": 28.2,
+   "E_threshold_analytic_aJ": 34.7,
+   "Lambda_sim_mm": 2.95,
+   "Lambda_star_mm": 3.01,
+   "max_modulation_pct": 19.7
+  },
+  {
+   "ell_um": 460.0,
+   "n_band": 0,
+   "n_cond": 15,
+   "strongest_nonbanding_aJ": 60.7,
+   "weakest_banding_aJ": "",
+   "E_threshold_analytic_aJ": 63.9,
+   "Lambda_sim_mm": 2.91,
+   "Lambda_star_mm": 4.09,
+   "max_modulation_pct": 11.3
+  }
+ ],
+ "ell_matching_Lambda_exp_um": 258.8,
+ "E_threshold_at_that_ell_aJ": 20.2,
+ "classifier_validation": "15/15",
+ "threshold": 0.15
+}
