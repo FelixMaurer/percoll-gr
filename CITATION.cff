@@ -7,20 +7,36 @@ repository-code: "https://github.com/FelixMaurer/percoll-gr"
 authors:
   - family-names: Maurer
     given-names: Felix
+    orcid: "https://orcid.org/0000-0002-6459-1204"
+    affiliation: "Experimental Physics, Saarland University, Saarbrücken, Germany"
   - family-names: Korneev
     given-names: Kirill
+    orcid: "https://orcid.org/0009-0005-9620-3359"
+    affiliation: "Experimental Physics, Saarland University, Saarbrücken, Germany"
   - family-names: Haessig
     given-names: Christoph
+    orcid: "https://orcid.org/0009-0005-0646-074X"
+    affiliation: "Department of Chemical Engineering, KU Leuven, Leuven, Belgium"
   - family-names: Kaestner
     given-names: Lars
+    orcid: "https://orcid.org/0000-0001-6796-9535"
+    affiliation: "Center for Biophysics, Saarland University, Saarbrücken, Germany"
   - family-names: Wagner
     given-names: Christian
+    orcid: "https://orcid.org/0000-0001-7788-4594"
+    affiliation: "Experimental Physics, Saarland University, Saarbrücken, Germany"
   - family-names: Koos
     given-names: Erin
+    orcid: "https://orcid.org/0000-0002-2468-2312"
+    affiliation: "Department of Chemical Engineering, KU Leuven, Leuven, Belgium"
   - family-names: Lettinga
     given-names: Minne Paul
+    orcid: "https://orcid.org/0000-0002-1894-2691"
+    affiliation: "Laboratory for Soft Matter and Biophysics, KU Leuven, Leuven, Belgium"
   - family-names: Darras
     given-names: Alexis
+    orcid: "https://orcid.org/0000-0003-1258-8465"
+    affiliation: "School of Physics, University of Bristol, Bristol, United Kingdom"
 preferred-citation:
   type: article
   title: "Characterizing the Percoll-induced interaction potential of red blood cells from micro- to macro-scale"

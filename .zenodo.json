@@ -1,0 +1,81 @@
+{
+  "title": "percoll-gr: analysis and figure code for the Percoll-induced interaction potential of red blood cells",
+  "upload_type": "software",
+  "description": "<p>Analysis, simulation and figure code, with the processed data, for the article <em>Characterizing the Percoll-induced interaction potential of red blood cells from micro- to macro-scale</em> (F. Maurer, K. Korneev, C. Haessig, L. Kaestner, C. Wagner, E. Koos, M. P. Lettinga, A. Darras; submitted to Proceedings of the National Academy of Sciences, 2026).</p><p>The repository reproduces every figure of the main text and the SI Appendix from the processed measurements (optical-tweezer force curves, confocal pair distribution functions g(r), band profiles of the density-gradient tubes) and from simulations of the band model, and contains the g(r) and coordination-number analysis of the confocal stacks.</p>",
+  "creators": [
+    {
+      "name": "Maurer, Felix",
+      "orcid": "0000-0002-6459-1204",
+      "affiliation": "Experimental Physics, Saarland University, Saarbrücken, Germany"
+    },
+    {
+      "name": "Korneev, Kirill",
+      "orcid": "0009-0005-9620-3359",
+      "affiliation": "Experimental Physics, Saarland University, Saarbrücken, Germany"
+    },
+    {
+      "name": "Haessig, Christoph",
+      "orcid": "0009-0005-0646-074X",
+      "affiliation": "Department of Chemical Engineering, KU Leuven, Leuven, Belgium"
+    },
+    {
+      "name": "Kaestner, Lars",
+      "orcid": "0000-0001-6796-9535",
+      "affiliation": "Center for Biophysics, Saarland University, Saarbrücken, Germany"
+    },
+    {
+      "name": "Wagner, Christian",
+      "orcid": "0000-0001-7788-4594",
+      "affiliation": "Experimental Physics, Saarland University, Saarbrücken, Germany"
+    },
+    {
+      "name": "Koos, Erin",
+      "orcid": "0000-0002-2468-2312",
+      "affiliation": "Department of Chemical Engineering, KU Leuven, Leuven, Belgium"
+    },
+    {
+      "name": "Lettinga, Minne Paul",
+      "orcid": "0000-0002-1894-2691",
+      "affiliation": "Laboratory for Soft Matter and Biophysics, KU Leuven, Leuven, Belgium"
+    },
+    {
+      "name": "Darras, Alexis",
+      "orcid": "0000-0003-1258-8465",
+      "affiliation": "School of Physics, University of Bristol, Bristol, United Kingdom"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "red blood cell aggregation",
+    "depletion interaction",
+    "pair distribution function",
+    "pattern formation",
+    "density gradient",
+    "Percoll",
+    "optical tweezers"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.48804/VAPVWP",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.48804/CNL04Y",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.1073/pnas.2515704122",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://github.com/FelixMaurer/RedPatterns",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ]
+}
