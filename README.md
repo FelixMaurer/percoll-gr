@@ -70,10 +70,10 @@ matplotlib 3.11, opencv 5.1, openpyxl 3.1 and torch 2.15.
 
 | Data | Origin | Where |
 |---|---|---|
-| Optical-tweezer force curves | K. Korneev, Saarland University | processed: `data/tweezer_*`; as delivered: Zenodo [data DOI] |
+| Optical-tweezer force curves | K. Korneev, Saarland University | processed: `data/tweezer_*`; as delivered: Zenodo, [doi:10.5281/zenodo.25008741](https://doi.org/10.5281/zenodo.25008741) |
 | Confocal stacks, segmentation masks, g(r), coordination numbers | C. Haessig, KU Leuven | processed: `data/all_gr_curves*.csv`, `data/new_gr_20260623/`; raw stacks and masks: KU Leuven RDR, [doi:10.48804/VAPVWP](https://doi.org/10.48804/VAPVWP) |
 | Segmentation (Omnipose model, training data, segmentation script) | C. Haessig, KU Leuven | KU Leuven RDR, [doi:10.48804/CNL04Y](https://doi.org/10.48804/CNL04Y) |
-| Band patterns in the density gradient | Maurer et al., PNAS 2025, [doi:10.1073/pnas.2515704122](https://doi.org/10.1073/pnas.2515704122) | processed: `data/bandmap/`, `data/spectra/`; one camera frame: `data/raw/`; all camera frames of the IPS series and the frame of Fig. 1a: Zenodo [data DOI] |
+| Band patterns in the density gradient | Maurer et al., PNAS 2025, [doi:10.1073/pnas.2515704122](https://doi.org/10.1073/pnas.2515704122) | processed: `data/bandmap/`, `data/spectra/`; one camera frame: `data/raw/`; all camera frames of the IPS series and the frame of Fig. 1a: Zenodo, [doi:10.5281/zenodo.25008741](https://doi.org/10.5281/zenodo.25008741) |
 | Simulation results | this work | `data/derived/` (regenerate with the `run_*.py` scripts) |
 
 ## License
@@ -96,7 +96,7 @@ If you use this code or data, please cite the paper (see also `CITATION.cff`):
 }
 ```
 
-The archived release of this repository: Zenodo [code DOI].
+The archived release of this repository: Zenodo, [doi:10.5281/zenodo.25008745](https://doi.org/10.5281/zenodo.25008745).
 
 ## Contact
 

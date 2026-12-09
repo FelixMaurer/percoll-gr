@@ -58,6 +58,11 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "10.5281/zenodo.25008741",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
       "identifier": "10.48804/VAPVWP",
       "relation": "isSupplementedBy",
       "resource_type": "dataset"
@@ -77,5 +82,6 @@
       "relation": "isDerivedFrom",
       "resource_type": "software"
     }
-  ]
+  ],
+  "version": "1.0.0"
 }
